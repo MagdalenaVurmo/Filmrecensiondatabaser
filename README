@@ -1,0 +1,15 @@
+POST /movies – Lägg till film	✅ <br>
+GET /movies – Lista alla filmer	✅ <br>
+GET /movies/:id – Filmens detaljer	✅ <br>
+PUT /movies/:id – Uppdatera film	✅ <br>
+GET /movies/:id/reviews – Recensioner för film	✅ <br>
+DELETE /movies/:id – Ta bort film	✅ <br>
+POST /reviews – Lägg till recension	✅ <br>
+GET /reviews – Lista alla recensioner	✅ <br>
+GET /reviews/:id – Recensionsdetaljer	✅  <br>
+PUT /reviews/:id – Uppdatera recension	✅  <br>
+DELETE /reviews/:id – Ta bort recension	✅  <br>
+POST /register – Registrera användare	✅ <br>
+POST /login – Logga in användare	✅ <br>
+
+Skriv npm run dev för att starta servern. <br>
